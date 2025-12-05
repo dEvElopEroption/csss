@@ -1,0 +1,28 @@
+li{
+color: rgba(13, 23, 167, 0.726);
+font-family: fantasy;
+}
+p{
+    color: rgba(17, 66, 230, 0.822);
+font-family: Arial, Helvetica, sans-serif;
+margin-top: 10px;
+}
+fieldset
+{
+color: rgb(13, 129, 238);
+}
+h1{
+    text-align: center;
+}
+body{
+    background-color: rgb(161, 167, 162);
+}
+.dd{
+    font-family: monospace;
+}
+.ss{
+    font-family: monospace;
+}
+img{
+float: right;   
+}
